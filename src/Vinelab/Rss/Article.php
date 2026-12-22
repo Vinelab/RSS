@@ -32,7 +32,7 @@ class Article
         foreach ($article as $attribute => $value) {
             // for enclosure, get the attributes as array
             if ($attribute == 'enclosure')
-                $value = current($value->attributes());
+                $value = current((array) $value->attributes());
             else
                 $value = (string) $value;
 
